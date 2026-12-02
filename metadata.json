@@ -1,0 +1,8 @@
+{
+  "name": "ECO NATURA",
+  "description": "Jabones naturales y cosmética artesanal ecológica elaborados con ingredientes botánicos seleccionados para cuidar tu piel y respetar el planeta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
